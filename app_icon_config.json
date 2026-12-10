@@ -1,6 +1,25 @@
 {
   "enabled": true,
-  "active_icon": "default",
-  "available_icons": ["default", "ramadan", "eid", "dhul_hijjah", "jummah"],
-  "schedules": []
+  "active_icon": "ramadan",
+  "available_icons": [
+    "default",
+    "ramadan",
+    "eid",
+    "dhul_hijjah",
+    "jummah"
+  ],
+  "schedules": [
+    {
+      "name": "شهر رمضان المبارك",
+      "icon": "ramadan",
+      "start_date": "2027-02-08",
+      "end_date": "2027-03-09"
+    },
+    {
+      "name": "رمضان كريم",
+      "icon": "ramadan",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-11"
+    }
+  ]
 }
