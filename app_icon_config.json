@@ -10,8 +10,8 @@
   ],
   "schedules": [
     {
-      "name": "رمضان المبارك",
-      "icon": "ramadan",
+      "name": "عيد مبارك",
+      "icon": "eid",
       "start_date": "2026-12-10",
       "end_date": "2026-12-11"
     }
