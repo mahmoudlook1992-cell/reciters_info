@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "active_icon": "ramadan",
+  "active_icon": "eid",
   "available_icons": [
     "default",
     "ramadan",
@@ -14,6 +14,12 @@
       "icon": "ramadan",
       "start_date": "2026-12-10",
       "end_date": "2026-12-12"
+    },
+    {
+      "name": "رمضان المبارك",
+      "icon": "ramadan",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-11"
     }
   ]
 }
