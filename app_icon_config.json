@@ -1,0 +1,6 @@
+{
+  "enabled": true,
+  "active_icon": "default",
+  "available_icons": ["default", "ramadan", "eid", "dhul_hijjah", "jummah"],
+  "schedules": []
+}
