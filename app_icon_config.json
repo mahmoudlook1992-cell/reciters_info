@@ -10,12 +10,6 @@
   ],
   "schedules": [
     {
-      "name": "رمضان كريم",
-      "icon": "ramadan",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-12"
-    },
-    {
       "name": "رمضان المبارك",
       "icon": "ramadan",
       "start_date": "2026-12-10",
