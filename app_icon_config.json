@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "active_icon": "default",
+  "active_icon": "ramadan",
   "available_icons": [
     "default",
     "ramadan",
@@ -10,10 +10,10 @@
   ],
   "schedules": [
     {
-      "name": "الأيقونة الافتراضية",
-      "icon": "default",
-      "start_date": "2026-12-14",
-      "end_date": "2030-11-14"
+      "name": "رمضان مبارك",
+      "icon": "ramadan",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-23"
     }
   ]
 }
