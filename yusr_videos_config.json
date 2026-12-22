@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-21",
+  "notes": "ارفع هذا الملف إلى مستودع GitHub العام ومرّر رابطه المباشر (Raw URL) عبر --dart-define=YUSR_VIDEOS_CONFIG_URL=... أو عبر YouTubeMediaService.instance.configureGitHubConfigUrl(...). استبدل القيم التي تبدأ بـ REPLACE_ بمعرفات القنوات (UC...) أو قوائم التشغيل (PL...) الرسمية التي تختارها.",
+  "sections": [
+    {
+      "id": "quran",
+      "title": "الْقُرْآنُ الْكَرِيمُ",
+      "subtitle": "تلاوات خاشعة مختارة من القنوات الرسمية",
+      "channelIds": [
+        "REPLACE_WITH_OFFICIAL_QURAN_CHANNEL_ID_1",
+        "REPLACE_WITH_OFFICIAL_QURAN_CHANNEL_ID_2"
+      ],
+      "playlistIds": [],
+      "featuredVideos": []
+    },
+    {
+      "id": "clips",
+      "title": "مُقْتَطَفَاتٌ دِينِيَّةٌ",
+      "subtitle": "فوائد ومواعظ إيمانية قصيرة ومؤثرة",
+      "channelIds": [
+        "REPLACE_WITH_OFFICIAL_CLIPS_CHANNEL_ID_1"
+      ],
+      "playlistIds": [],
+      "featuredVideos": []
+    },
+    {
+      "id": "ibtihalat",
+      "title": "ابْتِهَالَاتٌ وَتَوَاشِيحُ",
+      "subtitle": "ابتهالات وتواشيح دينية أصيلة",
+      "channelIds": [],
+      "playlistIds": [
+        "REPLACE_WITH_OFFICIAL_IBTIHALAT_PLAYLIST_ID_1"
+      ],
+      "featuredVideos": []
+    },
+    {
+      "id": "islamic_channels",
+      "title": "مِنْ قَنَوَاتٍ إِسْلَامِيَّةٍ",
+      "subtitle": "مختارات مرئية من قنوات دعوية موثوقة",
+      "channelIds": [
+        "REPLACE_WITH_OFFICIAL_DAWAH_CHANNEL_ID_1"
+      ],
+      "playlistIds": [],
+      "featuredVideos": []
+    },
+    {
+      "id": "tajweed",
+      "title": "تَجْوِيدُ الْقُرْآنِ الْكَرِيمِ",
+      "subtitle": "تلاوات مجوّدة ودروس في إتقان التلاوة",
+      "channelIds": [],
+      "playlistIds": [
+        "REPLACE_WITH_OFFICIAL_TAJWEED_PLAYLIST_ID_1"
+      ],
+      "featuredVideos": []
+    },
+    {
+      "id": "rare_recitations",
+      "title": "تِلَاوَاتٌ نَادِرَةٌ",
+      "subtitle": "تسجيلات قرآنية نادرة لكبار القراء",
+      "channelIds": [],
+      "playlistIds": [
+        "REPLACE_WITH_OFFICIAL_RARE_PLAYLIST_ID_1"
+      ],
+      "featuredVideos": []
+    },
+    {
+      "id": "withaq",
+      "title": "وِثَاقٌ وَتَذْكِرَةٌ",
+      "subtitle": "تدبّر وتذكرة ووثائقيات إيمانية",
+      "channelIds": [
+        "REPLACE_WITH_OFFICIAL_WITHAQ_CHANNEL_ID_1"
+      ],
+      "playlistIds": [],
+      "featuredVideos": []
+    }
+  ]
+}
