@@ -1,15 +1,15 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-21",
-  "notes": "ارفع هذا الملف إلى مستودع GitHub العام ومرّر رابطه المباشر (Raw URL) عبر --dart-define=YUSR_VIDEOS_CONFIG_URL=... أو عبر YouTubeMediaService.instance.configureGitHubConfigUrl(...). استبدل القيم التي تبدأ بـ REPLACE_ بمعرفات القنوات (UC...) أو قوائم التشغيل (PL...) الرسمية التي تختارها.",
+  "version": 2,
+  "updatedAt": "2026-12-22",
+  "notes": "ملف إعدادات المرئيات الإسلامية لتطبيق يُسر (مجاني 100% — GitHub JSON + تغذيات YouTube الرسمية بدون مفتاح API). يحتوي على معرفات القنوات الرسمية الموثقة فقط (UC...).",
   "sections": [
     {
       "id": "quran",
       "title": "الْقُرْآنُ الْكَرِيمُ",
       "subtitle": "تلاوات خاشعة مختارة من القنوات الرسمية",
       "channelIds": [
-        "REPLACE_WITH_OFFICIAL_QURAN_CHANNEL_ID_1",
-        "REPLACE_WITH_OFFICIAL_QURAN_CHANNEL_ID_2"
+        "UCKg2dp4g9Y0VOmciYlwsR7g",
+        "UCmMcOjsVehVlEOteyrhjI2Q"
       ],
       "playlistIds": [],
       "featuredVideos": []
@@ -19,7 +19,8 @@
       "title": "مُقْتَطَفَاتٌ دِينِيَّةٌ",
       "subtitle": "فوائد ومواعظ إيمانية قصيرة ومؤثرة",
       "channelIds": [
-        "REPLACE_WITH_OFFICIAL_CLIPS_CHANNEL_ID_1"
+        "UC_FFy2YxiElNMba-t-6VwTA",
+        "UCfpli4VHoS12syPkPxHl7XA"
       ],
       "playlistIds": [],
       "featuredVideos": []
@@ -27,19 +28,21 @@
     {
       "id": "ibtihalat",
       "title": "ابْتِهَالَاتٌ وَتَوَاشِيحُ",
-      "subtitle": "ابتهالات وتواشيح دينية أصيلة",
-      "channelIds": [],
-      "playlistIds": [
-        "REPLACE_WITH_OFFICIAL_IBTIHALAT_PLAYLIST_ID_1"
+      "subtitle": "ابتهالات وتواشيح وأناشيد إسلامية هادئة",
+      "channelIds": [
+        "UCzuEc6pl59Z-lADI3ceQK1w"
       ],
+      "playlistIds": [],
       "featuredVideos": []
     },
     {
       "id": "islamic_channels",
       "title": "مِنْ قَنَوَاتٍ إِسْلَامِيَّةٍ",
-      "subtitle": "مختارات مرئية من قنوات دعوية موثوقة",
+      "subtitle": "مختارات مرئية من قنوات دعوية وعلمية موثوقة",
       "channelIds": [
-        "REPLACE_WITH_OFFICIAL_DAWAH_CHANNEL_ID_1"
+        "UCWjCSGhmSGu0VLf2mPFS0Kg",
+        "UCr4Kz8-cozLWzGYa1WICePw",
+        "UCoxabeyx-KBuLth-cFgvwNw"
       ],
       "playlistIds": [],
       "featuredVideos": []
@@ -48,28 +51,30 @@
       "id": "tajweed",
       "title": "تَجْوِيدُ الْقُرْآنِ الْكَرِيمِ",
       "subtitle": "تلاوات مجوّدة ودروس في إتقان التلاوة",
-      "channelIds": [],
-      "playlistIds": [
-        "REPLACE_WITH_OFFICIAL_TAJWEED_PLAYLIST_ID_1"
+      "channelIds": [
+        "UCKg2dp4g9Y0VOmciYlwsR7g"
       ],
+      "playlistIds": [],
       "featuredVideos": []
     },
     {
       "id": "rare_recitations",
       "title": "تِلَاوَاتٌ نَادِرَةٌ",
       "subtitle": "تسجيلات قرآنية نادرة لكبار القراء",
-      "channelIds": [],
-      "playlistIds": [
-        "REPLACE_WITH_OFFICIAL_RARE_PLAYLIST_ID_1"
+      "channelIds": [
+        "UCKg2dp4g9Y0VOmciYlwsR7g",
+        "UC-L0cMpg7CpWUZosYKVfUZw"
       ],
+      "playlistIds": [],
       "featuredVideos": []
     },
     {
       "id": "withaq",
       "title": "وِثَاقٌ وَتَذْكِرَةٌ",
-      "subtitle": "تدبّر وتذكرة ووثائقيات إيمانية",
+      "subtitle": "تدبّر وتذكرة ودروس علمية وإيمانية",
       "channelIds": [
-        "REPLACE_WITH_OFFICIAL_WITHAQ_CHANNEL_ID_1"
+        "UC7naRnmAOTwDPu738W2SljQ",
+        "UCR5Zfn__d5frRO8HKjyzccA"
       ],
       "playlistIds": [],
       "featuredVideos": []
