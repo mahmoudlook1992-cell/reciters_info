@@ -1,0 +1,18 @@
+{
+  "policyVersion": 1,
+  "updatedAt": "2026-12-22",
+  "requireConsent": true,
+  "sendNotification": true,
+  "title": "سياسة المرئيات وحقوق النشر في تطبيق «يُسر»",
+  "summary": "يُشغَّل المحتوى المرئي عبر مشغّل يوتيوب الرسمي دون تنزيل أو استخراج للملفات، وتُحسب المشاهدة مباشرةً لناشر المقطع وقناته الأصلية. وبموافقتك تستمر في استخدام مكتبة المرئيات وفق سياسة الخصوصية المعتمدة.",
+  "changes": [
+    "التشغيل حصراً عبر مشغّل يوتيوب الرسمي مع احتساب المشاهدة لناشر المحتوى.",
+    "عدم تنزيل أو حفظ أو استخراج أي ملف فيديو على جهاز المستخدم.",
+    "نشر سجل المصادر والتراخيص كاملاً في ملف ATTRIBUTIONS.md مع إزالة فورية عند طلب صاحب الحق.",
+    "إتاحة التواصل المباشر لحقوق النشر عبر واتساب والبريد الإلكتروني داخل التطبيق."
+  ],
+  "privacyPolicyUrl": "https://sites.google.com/view/quran-privacy1/full-page-embed",
+  "attributionsRawUrl": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/main/ATTRIBUTIONS.md",
+  "whatsappNumber": "00962782717788",
+  "contactEmail": "mahmoud.look1992@gmail.com"
+}
