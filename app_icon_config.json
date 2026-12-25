@@ -1,1 +1,19 @@
-
+{
+  "enabled": true,
+  "active_icon": "ramadan",
+  "available_icons": [
+    "default",
+    "ramadan",
+    "eid",
+    "dhul_hijjah",
+    "jummah"
+  ],
+  "schedules": [
+    {
+      "name": "رمضان المبارك",
+      "icon": "ramadan",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-26"
+    }
+  ]
+}
