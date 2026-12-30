@@ -1,0 +1,822 @@
+{
+  "version": 1,
+  "packId": "comprehensive",
+  "updatedAt": "2026-12-30",
+  "license": "yusr_licensed",
+  "sources": [
+    {
+      "id": "src_comp_maqasid_fatiha",
+      "packId": "comprehensive",
+      "sourceType": "hadith",
+      "title": "صحيح مسلم (395)",
+      "author": "الإمام مسلم",
+      "referenceCode": "مسلم 395",
+      "grading": "صحيح",
+      "license": "verified_quran_sunnah",
+      "excerpt": "قسمت الصلاة بيني وبين عبدي نصفين، ولعبدي ما سأل."
+    },
+    {
+      "id": "src_comp_maqasid_baqarah",
+      "packId": "comprehensive",
+      "sourceType": "hadith",
+      "title": "صحيح مسلم (780)",
+      "author": "الإمام مسلم",
+      "referenceCode": "مسلم 780",
+      "grading": "صحيح",
+      "license": "verified_quran_sunnah",
+      "excerpt": "لا تجعلوا بيوتكم مقابر، إن الشيطان ينفر من البيت الذي تُقرأ فيه سورة البقرة."
+    },
+    {
+      "id": "src_comp_maqasid_kahf",
+      "packId": "comprehensive",
+      "sourceType": "hadith",
+      "title": "صحيح مسلم (809)",
+      "author": "الإمام مسلم",
+      "referenceCode": "مسلم 809",
+      "grading": "صحيح",
+      "license": "verified_quran_sunnah",
+      "excerpt": "من حفظ عشر آيات من أول سورة الكهف عُصم من الدجال."
+    },
+    {
+      "id": "src_comp_maqasid_mulk",
+      "packId": "comprehensive",
+      "sourceType": "hadith",
+      "title": "سنن الترمذي (2891)",
+      "author": "الإمام الترمذي",
+      "referenceCode": "الترمذي 2891",
+      "grading": "حسن صحيح",
+      "license": "verified_quran_sunnah",
+      "excerpt": "إن سورة من القرآن ثلاثون آية شفعت لرجل حتى غفر له، وهي سورة تبارك الذي بيده الملك."
+    },
+    {
+      "id": "src_comp_uloom_quran_asbab",
+      "packId": "comprehensive",
+      "sourceType": "quran",
+      "title": "سورة ص (29)",
+      "author": "القرآن الكريم",
+      "referenceCode": "ص 29",
+      "grading": "قطعي الثبوت",
+      "license": "verified_quran_sunnah",
+      "excerpt": "كِتَابٌ أَنْزَلْنَاهُ إِلَيْكَ مُبَارَكٌ لِيَدَّبَّرُوا آيَاتِهِ",
+      "surahNumber": 38,
+      "verseNumber": 29
+    },
+    {
+      "id": "src_comp_qawaid_fiqhiyyah",
+      "packId": "comprehensive",
+      "sourceType": "hadith",
+      "title": "سنن ابن ماجه (2340)",
+      "author": "ابن ماجه",
+      "referenceCode": "ابن ماجه 2340",
+      "grading": "صحيح",
+      "license": "verified_quran_sunnah",
+      "excerpt": "لا ضرر ولا ضرار."
+    },
+    {
+      "id": "src_comp_hadith_terminology",
+      "packId": "comprehensive",
+      "sourceType": "hadith",
+      "title": "صحيح مسلم (المقدمة)",
+      "author": "الإمام مسلم",
+      "referenceCode": "مسلم المقدمة",
+      "grading": "صحيح",
+      "license": "verified_quran_sunnah",
+      "excerpt": "كفى بالمرء كذباً أن يحدث بكل ما سمع."
+    },
+    {
+      "id": "src_comp_asma_allah_husna",
+      "packId": "comprehensive",
+      "sourceType": "quran",
+      "title": "سورة الأعراف (180)",
+      "author": "القرآن الكريم",
+      "referenceCode": "الأعراف 180",
+      "grading": "قطعي الثبوت",
+      "license": "verified_quran_sunnah",
+      "excerpt": "وَلِلَّهِ الْأَسْمَاءُ الْحُسْنَى فَادْعُوهُ بِهَا",
+      "surahNumber": 7,
+      "verseNumber": 180
+    },
+    {
+      "id": "src_comp_seerah_hijrah",
+      "packId": "comprehensive",
+      "sourceType": "quran",
+      "title": "سورة التوبة (40)",
+      "author": "القرآن الكريم",
+      "referenceCode": "التوبة 40",
+      "grading": "قطعي الثبوت",
+      "license": "verified_quran_sunnah",
+      "excerpt": "إِذْ يَقُولُ لِصَاحِبِهِ لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا",
+      "surahNumber": 9,
+      "verseNumber": 40
+    },
+    {
+      "id": "src_comp_seerah_fath_makkah",
+      "packId": "comprehensive",
+      "sourceType": "quran",
+      "title": "سورة النصر (1-3)",
+      "author": "القرآن الكريم",
+      "referenceCode": "النصر 1-3",
+      "grading": "قطعي الثبوت",
+      "license": "verified_quran_sunnah",
+      "excerpt": "إِذَا جَاءَ نَصْرُ اللَّهِ وَالْفَتْحُ",
+      "surahNumber": 110,
+      "verseNumber": 1
+    },
+    {
+      "id": "src_comp_islamic_banking",
+      "packId": "comprehensive",
+      "sourceType": "quran",
+      "title": "سورة البقرة (278)",
+      "author": "القرآن الكريم",
+      "referenceCode": "البقرة 278",
+      "grading": "قطعي الثبوت",
+      "license": "verified_quran_sunnah",
+      "excerpt": "يَا أَيُّهَا الَّذِينَ آمَنُوا اتَّقُوا اللَّهَ وَذَرُوا مَا بَقِيَ مِنَ الرِّبَا",
+      "surahNumber": 2,
+      "verseNumber": 278
+    },
+    {
+      "id": "src_comp_takaful_insurance",
+      "packId": "comprehensive",
+      "sourceType": "quran",
+      "title": "سورة المائدة (2)",
+      "author": "القرآن الكريم",
+      "referenceCode": "المائدة 2",
+      "grading": "قطعي الثبوت",
+      "license": "verified_quran_sunnah",
+      "excerpt": "وَتَعَاوَنُوا عَلَى الْبِرِّ وَالتَّقْوَى وَلَا تَعَاوَنُوا عَلَى الْإِثْمِ وَالْعُدْوَانِ",
+      "surahNumber": 5,
+      "verseNumber": 2
+    },
+    {
+      "id": "src_comp_organ_donation",
+      "packId": "comprehensive",
+      "sourceType": "quran",
+      "title": "سورة المائدة (32)",
+      "author": "القرآن الكريم",
+      "referenceCode": "المائدة 32",
+      "grading": "قطعي الثبوت",
+      "license": "verified_quran_sunnah",
+      "excerpt": "وَمَنْ أَحْيَاهَا فَكَأَنَّمَا أَحْيَا النَّاسَ جَمِيعًا",
+      "surahNumber": 5,
+      "verseNumber": 32
+    },
+    {
+      "id": "src_comp_ai_privacy_ethics",
+      "packId": "comprehensive",
+      "sourceType": "quran",
+      "title": "سورة الحجرات (12)",
+      "author": "القرآن الكريم",
+      "referenceCode": "الحجرات 12",
+      "grading": "قطعي الثبوت",
+      "license": "verified_quran_sunnah",
+      "excerpt": "وَلَا تَجَسَّسُوا وَلَا يَغْتَبْ بَعْضُكُمْ بَعْضًا",
+      "surahNumber": 49,
+      "verseNumber": 12
+    },
+    {
+      "id": "src_comp_family_tarbiyah",
+      "packId": "comprehensive",
+      "sourceType": "hadith",
+      "title": "صحيح البخاري (2587)",
+      "author": "الإمام البخاري",
+      "referenceCode": "البخاري 2587",
+      "grading": "صحيح",
+      "license": "verified_quran_sunnah",
+      "excerpt": "اتقوا الله واعدلوا بين أولادكم."
+    },
+    {
+      "id": "src_comp_talib_ilm_adab",
+      "packId": "comprehensive",
+      "sourceType": "hadith",
+      "title": "صحيح مسلم (2699)",
+      "author": "الإمام مسلم",
+      "referenceCode": "مسلم 2699",
+      "grading": "صحيح",
+      "license": "verified_quran_sunnah",
+      "excerpt": "من سلك طريقاً يلتمس فيه علماً سهّل الله له به طريقاً إلى الجنة."
+    },
+    {
+      "id": "src_comp_maqasid_yasin",
+      "packId": "comprehensive",
+      "sourceType": "quran",
+      "title": "سورة يس (82)",
+      "author": "القرآن الكريم",
+      "referenceCode": "يس 82",
+      "grading": "قطعي الثبوت",
+      "license": "verified_quran_sunnah",
+      "excerpt": "إِنَّمَا أَمْرُهُ إِذَا أَرَادَ شَيْئًا أَنْ يَقُولَ لَهُ كُنْ فَيَكُونُ",
+      "surahNumber": 36,
+      "verseNumber": 82
+    },
+    {
+      "id": "src_comp_maqasid_ali_imran",
+      "packId": "comprehensive",
+      "sourceType": "hadith",
+      "title": "صحيح مسلم (804)",
+      "author": "الإمام مسلم",
+      "referenceCode": "مسلم 804",
+      "grading": "صحيح",
+      "license": "verified_quran_sunnah",
+      "excerpt": "اقرؤوا الزهراوين البقرة وسورة آل عمران فإنهما تأتيان يوم القيامة كأنهما غمامتان."
+    },
+    {
+      "id": "src_comp_naskh_mansukh",
+      "packId": "comprehensive",
+      "sourceType": "quran",
+      "title": "سورة البقرة (106)",
+      "author": "القرآن الكريم",
+      "referenceCode": "البقرة 106",
+      "grading": "قطعي الثبوت",
+      "license": "verified_quran_sunnah",
+      "excerpt": "مَا نَنْسَخْ مِنْ آيَةٍ أَوْ نُنْسِهَا نَأْتِ بِخَيْرٍ مِنْهَا أَوْ مِثْلِهَا",
+      "surahNumber": 2,
+      "verseNumber": 106
+    },
+    {
+      "id": "src_comp_dar_alifta_guide",
+      "packId": "comprehensive",
+      "sourceType": "quran",
+      "title": "سورة النحل (43)",
+      "author": "القرآن الكريم",
+      "referenceCode": "النحل 43",
+      "grading": "قطعي الثبوت",
+      "license": "verified_quran_sunnah",
+      "excerpt": "فَاسْأَلُوا أَهْلَ الذِّكْرِ إِنْ كُنْتُمْ لَا تَعْلَمُونَ",
+      "surahNumber": 16,
+      "verseNumber": 43
+    }
+  ],
+  "entries": [
+    {
+      "id": "comp_maqasid_fatiha",
+      "packId": "comprehensive",
+      "category": "التفسير ومقاصد السور",
+      "title": "مقاصد سورة الفاتحة وأسرارها التربوية",
+      "bodyText": "سورة الفاتحة هي «أم الكتاب» و«السبع المثاني»، جمعت مقاصد القرآن كلها: الثناء على الله وتوحيده في الربوبية والألوهية والأسماء والصفات، والإيمان باليوم الآخر، وإفراد الله بالعبادة والاستعانة، وطلب الهداية للصراط المستقيم.",
+      "keywords": [
+        "سورة الفاتحة",
+        "مقاصد الفاتحة",
+        "أم الكتاب",
+        "تفسير الفاتحة"
+      ],
+      "verificationLevel": "qatiText",
+      "isFatwaSensitive": false,
+      "madhhabNote": "تجب قراءة الفاتحة في كل ركعة عند الجمهور، وتُعدّ ركناً لا تصح الصلاة بدونه للقادر.",
+      "dhikrOrDua": "اهدنا الصراط المستقيم، صراط الذين أنعمت عليهم.",
+      "practicalSteps": [
+        "استشعر مناجاة الله لك عند قراءة كل آية في الصلاة",
+        "تدبّر معنى «إياك نعبد وإياك نستعين» في سائر أعمالك"
+      ],
+      "followUps": [
+        "لماذا سُميت الفاتحة بالسبع المثاني؟"
+      ],
+      "sourceIds": [
+        "src_comp_maqasid_fatiha"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_maqasid_baqarah",
+      "packId": "comprehensive",
+      "category": "التفسير ومقاصد السور",
+      "title": "مقاصد سورة البقرة وفضلها",
+      "bodyText": "سورة البقرة أطول سور القرآن ومحورها «الاستخلاف في الأرض وبناء الأمة المسلمة»؛ فتبدأ بصفات المتقين ثم قصة استخلاف آدم ثم تحذيرات من أخطاء الأمم السابقة ثم تشريعات شاملة للعبادات والأسرة والاقتصاد وتُختم بآيات الإيمان والدعاء.",
+      "keywords": [
+        "سورة البقرة",
+        "فضل سورة البقرة",
+        "آية الكرسي",
+        "مقاصد البقرة"
+      ],
+      "verificationLevel": "qatiText",
+      "isFatwaSensitive": false,
+      "madhhabNote": "وردت أحاديث صحيحة متعددة في فضل قراءتها في البيوت وفضل آخر آيتين منها.",
+      "dhikrOrDua": "ربنا لا تؤاخذنا إن نسينا أو أخطأنا، ربنا ولا تحمل علينا إصراً كما حملته على الذين من قبلنا.",
+      "practicalSteps": [
+        "اقرأ آخر آيتين من سورة البقرة كل ليلة",
+        "اجعل لبيتك نصيباً منتظماً من تلاوة سورة البقرة"
+      ],
+      "followUps": [
+        "ما فضل قراءة آخر آيتين من سورة البقرة؟"
+      ],
+      "sourceIds": [
+        "src_comp_maqasid_baqarah"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_maqasid_kahf",
+      "packId": "comprehensive",
+      "category": "التفسير ومقاصد السور",
+      "title": "مقاصد سورة الكهف والفتن الأربع",
+      "bodyText": "تدور سورة الكهف حول العصمة من أربع فتن كبرى في حياة الإنسان: فتنة الدين (أصحاب الكهف)، فتنة المال (صاحب الجنتين)، فتنة العلم (موسى والخضر)، وفتنة السلطة (ذو القرنين)، وفي منتصفها ذكر إبليس لبيان أن أصل الفتن طاعته.",
+      "keywords": [
+        "سورة الكهف",
+        "يوم الجمعة",
+        "الفتن الأربع",
+        "الدجال"
+      ],
+      "verificationLevel": "qatiText",
+      "isFatwaSensitive": false,
+      "madhhabNote": "يُستحب قراءة سورة الكهف يوم الجمعة وليلتها وتدبّر قصصها الأربع.",
+      "dhikrOrDua": "ربنا آتنا من لدنك رحمة وهيئ لنا من أمرنا رشداً.",
+      "practicalSteps": [
+        "حافظ على قراءة سورة الكهف كل جمعة",
+        "احفظ أول عشر آيات منها للعصمة من فتنة الدجال"
+      ],
+      "followUps": [
+        "متى يبدأ وقت قراءة سورة الكهف يوم الجمعة؟"
+      ],
+      "sourceIds": [
+        "src_comp_maqasid_kahf"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_maqasid_mulk",
+      "packId": "comprehensive",
+      "category": "التفسير ومقاصد السور",
+      "title": "مقاصد سورة الملك والمنجية من عذاب القبر",
+      "bodyText": "تُرسّخ سورة الملك تعظيم مُلك الله وقدرته وإتقانه لخلق السماوات والأرض، وتربط بين التبصّر في الكون وبين الخشية من الله بالغيب، وقد سُمّيت بالمانعة والمنجية لأنها تشفع لصاحبها وتنجيه من عذاب القبر بإذن الله.",
+      "keywords": [
+        "سورة الملك",
+        "تبارك",
+        "عذاب القبر",
+        "قبل النوم"
+      ],
+      "verificationLevel": "consensus",
+      "isFatwaSensitive": false,
+      "madhhabNote": "يُستحب المداومة على قراءة سورة الملك كل ليلة قبل النوم.",
+      "dhikrOrDua": "اللهم قنا عذابك يوم تبعث عبادك.",
+      "practicalSteps": [
+        "اقرأ سورة الملك كل ليلة قبل النوم",
+        "تأمل آيات الإبداع الكوني في مطلع السورة"
+      ],
+      "followUps": [
+        "هل قراءة سورة الملك من الهاتف لها نفس الأجر؟"
+      ],
+      "sourceIds": [
+        "src_comp_maqasid_mulk"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_uloom_quran_asbab",
+      "packId": "comprehensive",
+      "category": "علوم القرآن",
+      "title": "علم أسباب النزول وفائدته في فهم الآيات",
+      "bodyText": "سبب النزول هو الحادثة أو السؤال الذي نزلت الآية القرآنية بشأنه وقت وقوعه؛ ومعرفته تعين على فهم المعنى الدقيق للآية ودفع الإشكال، مع القاعدة الأصولية المشهورة: «العبرة بعموم اللفظ لا بخصوص السبب».",
+      "keywords": [
+        "أسباب النزول",
+        "علوم القرآن",
+        "تفسير",
+        "عموم اللفظ"
+      ],
+      "verificationLevel": "consensus",
+      "isFatwaSensitive": false,
+      "madhhabNote": "لا يُقبل سبب النزول إلا بنقل صحيح مسند عن الصحابة الذين شاهدوا التنزيل.",
+      "dhikrOrDua": "اللهم علمنا التأويل وفقهنا في الدين.",
+      "practicalSteps": [
+        "راجع سبب النزول من مصادر معتمدة كأسباب النزول للواحدي ولباب النقول للسيوطي"
+      ],
+      "followUps": [
+        "ما الفرق بين المكي والمدني في القرآن؟"
+      ],
+      "sourceIds": [
+        "src_comp_uloom_quran_asbab"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_qawaid_fiqhiyyah",
+      "packId": "comprehensive",
+      "category": "أصول الفقه",
+      "title": "القواعد الفقهية الخمس الكبرى في الإسلام",
+      "bodyText": "تجمع الشريعة الإسلامية فروعها تحت خمس قواعد كبرى: 1) الأمور بمقاصدها، 2) اليقين لا يزول بالشك، 3) المشقة تجلب التيسير، 4) لا ضرر ولا ضرار، 5) العادة محكّمة. وهي ميزان عظيم لفهم يسر الشريعة وعدلها.",
+      "keywords": [
+        "القواعد الفقهية",
+        "اليقين لا يزول بالشك",
+        "المشقة تجلب التيسير",
+        "لا ضرر ولا ضرار"
+      ],
+      "verificationLevel": "consensus",
+      "isFatwaSensitive": false,
+      "madhhabNote": "اتفق الفقهاء من المذاهب الأربعة على حجية هذه القواعد الكلية في تخريج الفروع والنوازل.",
+      "dhikrOrDua": "اللهم ارزقنا الفقه في الدين والبصيرة في الشرع.",
+      "practicalSteps": [
+        "طبّق قاعدة «اليقين لا يزول بالشك» لدفع الوسواس في الوضوء والصلاة"
+      ],
+      "followUps": [
+        "كيف أطبق قاعدة اليقين لا يزول بالشك في الوضوء؟"
+      ],
+      "sourceIds": [
+        "src_comp_qawaid_fiqhiyyah"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_hadith_terminology",
+      "packId": "comprehensive",
+      "category": "علوم الحديث",
+      "title": "مصطلح الحديث: الصحيح والحسن والضعيف والموضوع",
+      "bodyText": "ينقسم الحديث النبوي من حيث القبول والرد إلى: الصحيح (اتصل سنده بنقل العدل الضابط بلا شذوذ ولا علة)، والحسن (خفّ ضبط راويه قليلاً)، والضعيف (فقد شرطاً من شروط القبول)، والموضوع (المكذوب المختلق الذي يحرم نقله إلا للتحذير منه).",
+      "keywords": [
+        "مصطلح الحديث",
+        "الحديث الصحيح",
+        "الحديث الضعيف",
+        "الموضوع",
+        "تخريج"
+      ],
+      "verificationLevel": "consensus",
+      "isFatwaSensitive": false,
+      "madhhabNote": "اتفق أهل الحديث على التثبت قبل نشر أي حديث، وتُقبل رواية الضعيف غير الشديد في فضائل الأعمال بشروط عند كثير من العلماء.",
+      "dhikrOrDua": "اللهم ارزقنا اتباع سنة نبيك ﷺ على بصيرة.",
+      "practicalSteps": [
+        "لا تنشر حديثاً عبر وسائل التواصل قبل التحقق من صحته",
+        "اعتمد على الصحيحين وكتب التخريج الموثوقة"
+      ],
+      "followUps": [
+        "ما هي الكتب الستة في الحديث النبوي؟"
+      ],
+      "sourceIds": [
+        "src_comp_hadith_terminology"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_asma_allah_husna",
+      "packId": "comprehensive",
+      "category": "العقيدة الإسلامية",
+      "title": "فقه أسماء الله الحسنى وأثرها الإيماني",
+      "bodyText": "لله تعالى تسعة وتسعون اسماً حسنى من أحصاها — أي حفظها وفهم معانيها وتعبّد لله بمقتضاها ودعا بها — دخل الجنة. وكل اسم يورث في القلب عبودية: فـ«الرحمن» يورث الرجاء، و«الرقيب» يورث المراقبة، و«الوكيل» يورث التوكل.",
+      "keywords": [
+        "أسماء الله الحسنى",
+        "العقيدة",
+        "الدعاء بأسماء الله",
+        "التوكل"
+      ],
+      "verificationLevel": "qatiText",
+      "isFatwaSensitive": false,
+      "madhhabNote": "الإحصاء الوارد في الحديث يشمل الحفظ والفهم والعمل والدعاء بها.",
+      "dhikrOrDua": "يا حي يا قيوم برحمتك أستغيث، أصلح لي شأني كله.",
+      "practicalSteps": [
+        "ادعُ الله في كل حاجة بالاسم المناسب لها (يا رزاق، يا شافي، يا غفور)"
+      ],
+      "followUps": [
+        "ما معنى إحصاء أسماء الله الحسنى؟"
+      ],
+      "sourceIds": [
+        "src_comp_asma_allah_husna"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_seerah_hijrah",
+      "packId": "comprehensive",
+      "category": "السيرة النبوية",
+      "title": "الهجرة النبوية: التخطيط والتوكل وبناء المجتمع",
+      "bodyText": "تُعدّ الهجرة النبوية من مكة إلى المدينة نموذجاً فريداً للجمع بين الأخذ الكامل بالأسباب (اختيار الدليل، والتمويه، واختيار الغار، والتوقيت) وبين كمال التوكل على الله ﴿لَا تَحْزَنْ إِنَّ اللَّهَ مَعَنَا﴾، وأسّست لبناء المسجد والمؤاخاة ووثيقة المدينة.",
+      "keywords": [
+        "الهجرة النبوية",
+        "السيرة النبوية",
+        "وثيقة المدينة",
+        "الأخذ بالأسباب"
+      ],
+      "verificationLevel": "consensus",
+      "isFatwaSensitive": false,
+      "madhhabNote": "تستخلص من الهجرة دروس قيادية وتربوية خالدة في الصبر والتخطيط والتعايش السلمي.",
+      "dhikrOrDua": "اللهم اجعل هجرتنا الدائمة مما نهيت عنه إلى ما أمرت به.",
+      "practicalSteps": [
+        "اجمع في مشاريعك بين التخطيط الدقيق والتوكل القلبي الصادق"
+      ],
+      "followUps": [
+        "ما أهم بنود وثيقة المدينة؟"
+      ],
+      "sourceIds": [
+        "src_comp_seerah_hijrah"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_seerah_fath_makkah",
+      "packId": "comprehensive",
+      "category": "السيرة النبوية",
+      "title": "فتح مكة ودرس العفو والتسامح النبوي",
+      "bodyText": "في رمضان من السنة الثامنة للهجرة دخل النبي ﷺ مكة فاتحاً متواضعاً خافضاً رأسه شاكراً لله، وحقن الدماء وأعلن العفو العام عن أهل مكة قائلاً: «اذهبوا فأنتم الطلقاء»، فكان أعظم فتح في القلوب قبل البلاد.",
+      "keywords": [
+        "فتح مكة",
+        "العفو",
+        "السيرة",
+        "الطلقاء"
+      ],
+      "verificationLevel": "consensus",
+      "isFatwaSensitive": false,
+      "madhhabNote": "يبرز فتح مكة رحمة الإسلام وسمو أخلاقه عند القدرة والتمكين.",
+      "dhikrOrDua": "اللهم إنك عفو تحب العفو فاعف عني.",
+      "practicalSteps": [
+        "تخلّق بالعفو عند المقدرة وتواضع عند النجاح"
+      ],
+      "followUps": [
+        "متى وقع فتح مكة؟"
+      ],
+      "sourceIds": [
+        "src_comp_seerah_fath_makkah"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_islamic_banking",
+      "packId": "comprehensive",
+      "category": "فقه النوازل المعاصرة",
+      "title": "الفرق بين المصارف الإسلامية والمصارف التقليدية",
+      "bodyText": "تقوم المصارف الإسلامية على التمويل الحقيقي المرتبط بالأصول والمشاريع (كالمرابحة للآمر بالشراء، والمشاركة، والمضاربة، والإجارة المنتهية بالتمليك) تحت رقابة هيئات شرعية، وتبتعد عن الإقراض بالفائدة الربوية المحضة.",
+      "keywords": [
+        "البنوك الإسلامية",
+        "المرابحة",
+        "الربا",
+        "التمويل الإسلامي"
+      ],
+      "verificationLevel": "needsScholar",
+      "isFatwaSensitive": true,
+      "madhhabNote": "يُشترط لصحة المرابحة المصرفية تملّك البنك للسلعة حقيقةً أو حكماً قبل بيعها للعميل؛ ويُراجع العقد المفصل مع مختص.",
+      "dhikrOrDua": "اللهم بارك لنا في أموالنا وجنّبنا الشبهات.",
+      "practicalSteps": [
+        "اقرأ بنود عقد التمويل وتأكد من اعتماد الهيئة الشرعية للمنتج"
+      ],
+      "followUps": [
+        "ما هي شروط صحة بيع المرابحة؟"
+      ],
+      "sourceIds": [
+        "src_comp_islamic_banking"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_takaful_insurance",
+      "packId": "comprehensive",
+      "category": "فقه النوازل المعاصرة",
+      "title": "التأمين التكافلي التعاوني وضوابطه الشرعية",
+      "bodyText": "التأمين التكافلي الإسلامي يقوم على مبدأ التبرع والتعاون بين المشتركين في صندوق مشترك لتفتيت الأخطار وجبر الأضرار دون استرباح من أقساط المؤمنين، مع استثمار الفائض بطرق مشروعة، وهو البديل الشرعي المعتمد لدى المجامع الفقهية.",
+      "keywords": [
+        "التأمين التكافلي",
+        "التأمين التعاوني",
+        "التأمين الصحي",
+        "النوازل"
+      ],
+      "verificationLevel": "madhhabDiff",
+      "isFatwaSensitive": true,
+      "madhhabNote": "أجازت المجامع الفقهية التأمين التعاوني التكافلي، وأجازت دار الإفتاء المصرية التأمين الصحي والاجتماعي والمركبات الإلزامي لما فيه من مصلحة وتكافل.",
+      "dhikrOrDua": "اللهم احفظنا بحفظك ويسّر لنا أسباب السلامة.",
+      "practicalSteps": [
+        "فضّل شركات التأمين التكافلي الإسلامي متى توفرت في بلدك"
+      ],
+      "followUps": [
+        "ما حكم التأمين الصحي عن طريق جهة العمل؟"
+      ],
+      "sourceIds": [
+        "src_comp_takaful_insurance"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_organ_donation",
+      "packId": "comprehensive",
+      "category": "فقه النوازل الطبية",
+      "title": "حكم التبرع بالأعضاء وزراعتها شرعاً",
+      "bodyText": "أجاز مجمع الفقه الإسلامي ودار الإفتاء المصرية التبرع بالأعضاء لإنقاذ حياة إنسان أو رفع ضرر بالغ عنه بضوابط صارمة: ألا يضرّ التبرع بحياة المتبرع الحي، وأن يكون تبرعاً مجانياً محضاً يحرم فيه البيع والاتجار بالأعضاء، وبإذن معتبر.",
+      "keywords": [
+        "التبرع بالأعضاء",
+        "زراعة الأعضاء",
+        "الطب الإسلامي",
+        "الضوابط الشرعية"
+      ],
+      "verificationLevel": "needsScholar",
+      "isFatwaSensitive": true,
+      "madhhabNote": "اتفق المجيزون على تحريم بيع الأعضاء البشرية تحريماً قطعياً وصيانة كرامة الإنسان حياً وميتاً.",
+      "dhikrOrDua": "اللهم اشف مرضانا ومرضى المسلمين.",
+      "practicalSteps": [
+        "التزم بالضوابط الطبية والقانونية والشرعية المعتمدة في بلدك"
+      ],
+      "followUps": [
+        "هل يجوز التبرع بالدم؟"
+      ],
+      "sourceIds": [
+        "src_comp_organ_donation"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_ai_privacy_ethics",
+      "packId": "comprehensive",
+      "category": "فقه النوازل الرقمية",
+      "title": "أخلاقيات الذكاء الاصطناعي والخصوصية الرقمية في الإسلام",
+      "bodyText": "يُرسي الإسلام قواعد راسخة لحماية الخصوصية ومنع التجسس والتزوير والبهتان؛ فلا يجوز استخدام أدوات الذكاء الاصطناعي في تزييف الصور والأصوات للإضرار بالناس، أو انتهاك خصوصية الآخرين، أو سرقة حقوق الملكية الفكرية، ويجب التحري في النصوص الدينية المولّدة آلياً.",
+      "keywords": [
+        "الذكاء الاصطناعي",
+        "الخصوصية",
+        "التزييف العميق",
+        "الأمن السيبراني"
+      ],
+      "verificationLevel": "consensus",
+      "isFatwaSensitive": false,
+      "madhhabNote": "تندرج حماية الحقوق الفكرية والخصوصية الرقمية تحت مقاصد الشريعة في حفظ المال والعِرض والعقل.",
+      "dhikrOrDua": "اللهم أرنا الحق حقاً وارزقنا اتباعه.",
+      "practicalSteps": [
+        "تحقق من أي آية أو حديث قبل نشره من أدوات الذكاء الاصطناعي",
+        "احترم خصوصية الآخرين وحقوق التأليف الرقمية"
+      ],
+      "followUps": [
+        "ما حكم استخدام برامج مقرصنة؟"
+      ],
+      "sourceIds": [
+        "src_comp_ai_privacy_ethics"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_family_tarbiyah",
+      "packId": "comprehensive",
+      "category": "التربية الأسرية",
+      "title": "منهج الإسلام في تربية الأبناء وبناء الأسرة المستقرة",
+      "bodyText": "تقوم التربية الإسلامية على القدوة الحسنة والرحمة والعدل بين الأولاد والتدرّج في تعليم الصلاة والقرآن والأخلاق دون قسوة منفّرة، مع تحصين البيت بالذكر والحوار الهادئ واحترام مشاعر الطفل.",
+      "keywords": [
+        "تربية الأبناء",
+        "الأسرة المسلمة",
+        "العدل بين الأولاد",
+        "القدوة"
+      ],
+      "verificationLevel": "consensus",
+      "isFatwaSensitive": false,
+      "madhhabNote": "العدل بين الأولاد في العطية والمعاملة واجب أو مستحب مؤكد لحفظ المودة ومنع الشحناء.",
+      "dhikrOrDua": "رَبِّ اجْعَلْنِي مُقِيمَ الصَّلَاةِ وَمِنْ ذُرِّيَّتِي رَبَّنَا وَتَقَبَّلْ دُعَاءِ.",
+      "practicalSteps": [
+        "كن قدوة عملية في الصلاة والصدق والهدوء",
+        "خصص وقتاً يومياً للحوار والقراءة مع أبنائك"
+      ],
+      "followUps": [
+        "كيف أحبّب طفلي في القرآن والصلاة؟"
+      ],
+      "sourceIds": [
+        "src_comp_family_tarbiyah"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_talib_ilm_adab",
+      "packId": "comprehensive",
+      "category": "آداب العلم",
+      "title": "آداب طالب العلم الشرعي ومنهجية التدرج",
+      "bodyText": "طلب العلم الشرعي من أعظم القربات؛ وأسسه: إخلاص النية لله، التدرّج من صغار العلم قبل كباره، التلقي عن أهل العلم الموثوقين، العمل بما يُعلَم، والإنصاف مع المخالفين في المسائل الاجتهادية.",
+      "keywords": [
+        "طلب العلم",
+        "آداب طالب العلم",
+        "المنهجية",
+        "التدرج"
+      ],
+      "verificationLevel": "consensus",
+      "isFatwaSensitive": false,
+      "madhhabNote": "ينبغي لطالب العلم البداية بمختصرات العقيدة والفقه والتزكية قبل المطولات.",
+      "dhikrOrDua": "رَبِّ زِدْنِي عِلْمًا.",
+      "practicalSteps": [
+        "ابدأ بمتن مختصر مع شرح عالم ثقة",
+        "طبّق ما تتعلمه في عبادتك وأخلاقك يومياً"
+      ],
+      "followUps": [
+        "ما أفضل الكتب للمبتدئ في الفقه والتفسير؟"
+      ],
+      "sourceIds": [
+        "src_comp_talib_ilm_adab"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_maqasid_yasin",
+      "packId": "comprehensive",
+      "category": "التفسير ومقاصد السور",
+      "title": "مقاصد سورة يس وإثبات البعث والرسالة",
+      "bodyText": "تُركّز سورة يس على أصول العقيدة الثلاثة: صدق الرسالة النبوية، دلائل الوحدانية والقدرة الإلهية في الآفاق والأنفس، وإثبات البعث والنشور والجزاء، وتعرض قصة صاحب يس نموذجاً للناصح الصادق لقومه.",
+      "keywords": [
+        "سورة يس",
+        "تفسير يس",
+        "مقاصد يس",
+        "البعث"
+      ],
+      "verificationLevel": "qatiText",
+      "isFatwaSensitive": false,
+      "madhhabNote": "تُستحب قراءة سورة يس بتدبّر لمعانيها العظيمة في التوحيد والبعث.",
+      "dhikrOrDua": "سبحان الذي بيده ملكوت كل شيء وإليه ترجعون.",
+      "practicalSteps": [
+        "اقرأ سورة يس بتدبر آيات القدرة الكونية في الشمس والقمر والفلك"
+      ],
+      "followUps": [
+        "ما الدروس المستفادة من قصة صاحب يس؟"
+      ],
+      "sourceIds": [
+        "src_comp_maqasid_yasin"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_maqasid_ali_imran",
+      "packId": "comprehensive",
+      "category": "التفسير ومقاصد السور",
+      "title": "مقاصد سورة آل عمران: الثبات على الحق والوحدة",
+      "bodyText": "سورة آل عمران هي شقيقة البقرة و«الزهراوان»؛ ومحورها الثبات على الإسلام فكرياً في الحوار مع المخالفين، وعملياً في ميادين البلاء (كما في دروس غزوة أحد)، والدعوة إلى الاعتصام بحبل الله وترك التفرق.",
+      "keywords": [
+        "سورة آل عمران",
+        "الزهراوان",
+        "الثبات",
+        "غزوة أحد"
+      ],
+      "verificationLevel": "qatiText",
+      "isFatwaSensitive": false,
+      "madhhabNote": "تُختم السورة بآيات التفكر في خلق السماوات والأرض والدعاء الجامع لأولي الألباب.",
+      "dhikrOrDua": "رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِنْ لَدُنْكَ رَحْمَةً.",
+      "practicalSteps": [
+        "ادعُ بدعاء الثبات في مطلع السورة يومياً",
+        "تأمّل دروس الصبر والوحدة في آيات غزوة أحد"
+      ],
+      "followUps": [
+        "ما فضل قراءة الزهراوين (البقرة وآل عمران)؟"
+      ],
+      "sourceIds": [
+        "src_comp_maqasid_ali_imran"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_naskh_mansukh",
+      "packId": "comprehensive",
+      "category": "علوم القرآن",
+      "title": "الناسخ والمنسوخ في القرآن الكريم وضوابطه",
+      "bodyText": "النسخ هو رفع حكم شرعي متقدم بدليل شرعي متأخر لحكمة بالغة وتدرّج رحيم في التشريع (كالتدرّج في تحريم الخمر وتحويل القبلة). ولا يثبت النسخ بالظن بل بدليل صحيح أو إجماع، ولا يقع في الأخبار ولا أصول العقائد.",
+      "keywords": [
+        "الناسخ والمنسوخ",
+        "علوم القرآن",
+        "التدرج في التشريع"
+      ],
+      "verificationLevel": "consensus",
+      "isFatwaSensitive": false,
+      "madhhabNote": "متى أمكن الجمع بين الآيتين قُدّم الجمع على دعوى النسخ عند جماهير الأصوليين.",
+      "dhikrOrDua": "اللهم فقّهنا في كتابك وعلّمنا ما ينفعنا.",
+      "practicalSteps": [
+        "لا تجزم بنسخ آية إلا بعد مراجعة كتب التفسير وعلوم القرآن المعتمدة"
+      ],
+      "followUps": [
+        "ما الحكمة من وجود النسخ في التشريع؟"
+      ],
+      "sourceIds": [
+        "src_comp_naskh_mansukh"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    },
+    {
+      "id": "comp_dar_alifta_guide",
+      "packId": "comprehensive",
+      "category": "المرجعية الإفتائية",
+      "title": "منهجية الفتوى المؤسسية ومرجعية دار الإفتاء المصرية",
+      "bodyText": "تعتمد الفتوى المؤسسية الرشيدة — وفي مقدمتها دار الإفتاء المصرية والمجامع الفقهية المعتبرة — على أربع مراحل: التصوير الدقيق للواقعة، التكييف الفقهي، بيان الحكم الشرعي بالأدلة والمقاصد، وتنزيل الحكم على الواقع مع مراعاة التيسير ورفع الحرج.",
+      "keywords": [
+        "دار الإفتاء المصرية",
+        "الفتوى",
+        "المجامع الفقهية",
+        "ضوابط الفتوى"
+      ],
+      "verificationLevel": "consensus",
+      "isFatwaSensitive": false,
+      "madhhabNote": "في المسائل الفردية المعقدة (كالطلاق والمواريث المركّبة والنزاعات المالية) يُرجع مباشرةً لدار الإفتاء المصرية (الخط المختصر 107 أو dar-alifta.org) أو الجهة الإفتائية الرسمية ببلد السائل.",
+      "dhikrOrDua": "اللهم سدّد علماء الأمة وبارك في جهودهم في خدمة الدين.",
+      "practicalSteps": [
+        "فرّق بين المعلومة الشرعية العامة والفتوى الشخصية الخاصة",
+        "تواصل مع الجهة الإفتائية المختصة في النوازل الفردية"
+      ],
+      "followUps": [
+        "كيف أتواصل مع دار الإفتاء المصرية؟"
+      ],
+      "sourceIds": [
+        "src_comp_dar_alifta_guide"
+      ],
+      "version": 1,
+      "updatedAtMs": 1798626419520
+    }
+  ]
+}

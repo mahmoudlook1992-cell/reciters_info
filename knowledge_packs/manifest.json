@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "repository": "https://github.com/mahmoudlook1992-cell/reciters_info",
+  "updatedAt": "2026-12-30T13:25:00+03:00",
+  "packs": {
+    "extended": {
+      "packId": "extended",
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/main/knowledge_packs/extended_pack_v1.json.gz",
+      "sha256": "e3a6d6d60fbef93db69799e51486ced05253ae731f1267852f140129247a3c8d",
+      "sizeBytes": 9687,
+      "entriesCount": 20,
+      "sourcesCount": 20
+    },
+    "comprehensive": {
+      "packId": "comprehensive",
+      "version": 1,
+      "url": "https://raw.githubusercontent.com/mahmoudlook1992-cell/reciters_info/main/knowledge_packs/comprehensive_pack_v1.json.gz",
+      "sha256": "7d3c34dea33c678eedb414917e389c45a748937b58f18764b8c2f38f8a547b32",
+      "sizeBytes": 8978,
+      "entriesCount": 20,
+      "sourcesCount": 20
+    }
+  },
+  "deltas": []
+}
