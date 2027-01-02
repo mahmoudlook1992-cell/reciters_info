@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "active_icon": "eid",
+  "active_icon": "default",
   "available_icons": [
     "default",
     "ramadan",
@@ -13,7 +13,7 @@
   "schedules": [
     {
       "name": "شهر رمضان المبارك",
-      "icon": "ramadan",
+      "icon": "eid",
       "start_date": "2027-02-08",
       "end_date": "2027-03-09"
     }
