@@ -1,6 +1,12 @@
 {
   "latest_version": "1.0.1",
+  "build_number": 3,
+  "min_version": "1.0.0",
   "force_update": false,
+  "release_date": "2027-01-02",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.nasir.abi_quran",
+  "changelog_ar": "تحديث شامل لتطبيق يُسر:\n• التسبيح بالصوت (ذكر AI محلي صامت بدون رنين الميكروفون، تتبّع قراءة الذكر كاملاً، وإغلاق تلقائي بعد 10 دقائق خمول).\n• تطوير قسم «صدقة جارية»: تذكير الذكرى السنوية تلقائياً 7 صباحاً بصورة أبيض وأسود ومحاذاة تلقائية للوجه، أرضية ثلاثية الأبعاد مضاءة وخلفية روحانية ودعاء بصيغة الجمع.\n• توسيع «اسأل يُسر» بموسوعة شرعية موثّقة وفهم العامية والفصحى وحماية كاملة لقفل «مذكراتي ومفكرتي».\n• ضبط وترتيب سطور وآيات جميع صفحات المصحف الـ 604 بدقة علمية كاملة (6,236 آية).\n• إصلاح فوري لنافذة «سؤال يهمك» وتحديث الجولة التعريفية الذكية إلى 13 خطوة وتصحيح اسم معلمة القرآن «أسيل».",
+  "changelog_en": "Major Yusr Update:\n• Silent continuous Voice Tasbeeh (Local AI) with full-recitation tracking & 10-min auto-close.\n• Upgraded Sadaqah Jariyah: automatic 7:00 AM yearly memorial reminders with auto-centered B&W portrait, 3D glowing pedestal, spiritual backdrop & plural dua.\n• Expanded Ask Yusr local verified Islamic encyclopedia with colloquial/Fusha understanding & strict My Notes lock protection.\n• Scientifically verified 604-page Mushaf layout (all 6,236 verses aligned cleanly).\n• Fixed Did-You-Pray dialog freeze & refreshed the 13-step lightweight onboarding tour.",
   "title": "تحديث جديد متوفر ✨",
   "release_notes": [
     "إضافة بوصلة القبلة ثلاثية الأبعاد مع 5 ثيمات تفاعلية",
